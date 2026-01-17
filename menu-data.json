@@ -1,0 +1,478 @@
+{
+  "metadata": {
+    "name": "Brew Coffee & Tea Spot",
+    "lastUpdated": "2026-01-17",
+    "currency": "MXN",
+    "locale": "es-MX"
+  },
+  "categories": [
+    {
+      "id": "barra-tradicional",
+      "name": "Barra Tradicional",
+      "icon": "☕",
+      "items": [
+        {
+          "id": "americano",
+          "name": "Americano",
+          "prices": {
+            "8oz": 50,
+            "12oz": 55
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "latte",
+          "name": "Latte",
+          "prices": {
+            "8oz": 70,
+            "12oz": 85
+          },
+          "available": true,
+          "featured": true
+        },
+        {
+          "id": "cappuccino",
+          "name": "Cappuccino",
+          "prices": {
+            "8oz": 60,
+            "12oz": 75
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "espresso",
+          "name": "Espresso",
+          "prices": {
+            "single": 35
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "cortado",
+          "name": "Cortado",
+          "prices": {
+            "single": 65
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "macchiato",
+          "name": "Macchiato",
+          "prices": {
+            "3oz": 55
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "metodos-filtrado",
+      "name": "Métodos de Filtrado",
+      "icon": "🔬",
+      "items": [
+        {
+          "id": "chemex",
+          "name": "Chemex",
+          "prices": {
+            "8oz": 65,
+            "12oz": 75
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "kalita",
+          "name": "Kalita",
+          "prices": {
+            "8oz": 65,
+            "12oz": 75
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "prensa-francesa",
+          "name": "Prensa Francesa",
+          "prices": {
+            "8oz": 65,
+            "12oz": 75
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "aero-press",
+          "name": "Aero Press",
+          "prices": {
+            "8oz": 65,
+            "12oz": 75
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "alternos",
+      "name": "Alternos",
+      "icon": "🌟",
+      "items": [
+        {
+          "id": "mocha",
+          "name": "Mocha",
+          "prices": {
+            "caliente": 85,
+            "frio": 95
+          },
+          "available": true,
+          "featured": true
+        },
+        {
+          "id": "matcha",
+          "name": "Matcha",
+          "prices": {
+            "caliente": 75,
+            "frio": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "golden",
+          "name": "Golden",
+          "prices": {
+            "caliente": 75,
+            "frio": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "chai",
+          "name": "Chai",
+          "prices": {
+            "caliente": 75,
+            "frio": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "algarroba",
+          "name": "Algarroba",
+          "prices": {
+            "caliente": 75,
+            "frio": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "chocolate",
+          "name": "Chocolate",
+          "prices": {
+            "caliente": 60,
+            "frio": 70
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "te-tisana",
+          "name": "Té/Tisana",
+          "prices": {
+            "caliente": 65,
+            "frio": 75
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "bebidas-frias",
+      "name": "Bebidas Frías",
+      "icon": "🧊",
+      "items": [
+        {
+          "id": "frappe",
+          "name": "Frappé",
+          "prices": {
+            "regular": 95
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "cold-brew",
+          "name": "Cold Brew",
+          "prices": {
+            "regular": 80
+          },
+          "available": true,
+          "featured": true
+        },
+        {
+          "id": "espresso-tonic",
+          "name": "Espresso Tonic",
+          "prices": {
+            "regular": 80
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "latte-frio",
+          "name": "Latte",
+          "prices": {
+            "regular": 90
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "smoothie-fruta",
+          "name": "Smoothie Fruta",
+          "prices": {
+            "regular": 90
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "soda-italiana",
+          "name": "Soda Italiana",
+          "prices": {
+            "regular": 70
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "bebidas-temporada",
+          "name": "Bebidas de Temporada",
+          "prices": {
+            "regular": 95
+          },
+          "available": true,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "mocktails",
+      "name": "Mocktails",
+      "icon": "🍹",
+      "items": [
+        {
+          "id": "lemon-cold-brew",
+          "name": "Lemon Cold Brew",
+          "prices": {
+            "regular": 95
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "blueberry-espresso-tonic",
+          "name": "Blueberry Espresso Tonic",
+          "prices": {
+            "regular": 95
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "lemon-spritzer",
+          "name": "Lemon Spritzer",
+          "prices": {
+            "regular": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "mojito",
+          "name": "Mojito",
+          "prices": {
+            "regular": 85
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "aperol",
+          "name": "Aperol",
+          "prices": {
+            "regular": 100
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "prices": {
+            "regular": 100
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "peach-wine",
+          "name": "Peach Wine",
+          "prices": {
+            "regular": 100
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "clamato",
+          "name": "Clamato",
+          "prices": {
+            "regular": 90
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "bebidas-refrigeradas",
+      "name": "Bebidas Refrigeradas",
+      "icon": "🥤",
+      "items": [
+        {
+          "id": "soda",
+          "name": "Soda",
+          "prices": {
+            "regular": 22
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "agua",
+          "name": "Agua",
+          "prices": {
+            "regular": 15
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "celsius",
+          "name": "Celsius",
+          "prices": {
+            "regular": 60
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "gatorade",
+          "name": "Gatorade",
+          "prices": {
+            "regular": 30
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "agua-mineral",
+          "name": "Agua Mineral",
+          "prices": {
+            "regular": 40
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "icon": "➕",
+      "items": [
+        {
+          "id": "shot-espresso",
+          "name": "Shot Espresso",
+          "prices": {
+            "regular": 15
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "jarabe",
+          "name": "Jarabe",
+          "prices": {
+            "regular": 10
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "leche-vegetal",
+          "name": "Leche Vegetal",
+          "prices": {
+            "regular": 15
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "vaso-leche",
+          "name": "Vaso Leche",
+          "prices": {
+            "regular": 35
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "vaso-hielo",
+          "name": "Vaso Hielo",
+          "prices": {
+            "regular": 15
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "boba",
+          "name": "Boba",
+          "prices": {
+            "regular": 25
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "foam",
+          "name": "Foam",
+          "prices": {
+            "regular": 30
+          },
+          "available": true,
+          "featured": false
+        },
+        {
+          "id": "fruta",
+          "name": "Fruta",
+          "prices": {
+            "regular": 20
+          },
+          "available": true,
+          "featured": false
+        }
+      ]
+    }
+  ]
+}

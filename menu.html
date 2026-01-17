@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menú digital de Brew Coffee & Tea Spot - Café de especialidad en Tijuana">
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Menú - Brew Coffee & Tea Spot">
+    <meta property="og:description" content="Explora nuestro menú de cafés de especialidad, bebidas frías y mocktails">
+    <meta property="og:type" content="website">
+    
+    <!-- Preconnect para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <title>Menú - Brew Coffee & Tea Spot</title>
+    
+    <!-- Tipografía premium similar al diseño original -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="menu-styles.css">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W6GEQY8D28"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-W6GEQY8D28', {
+            'page_title': 'Menu Digital'
+        });
+    </script>
+</head>
+<body>
+    <!-- Loading state -->
+    <div id="loading-spinner" class="loading-spinner" aria-live="polite">
+        <div class="spinner"></div>
+        <p>Cargando menú...</p>
+    </div>
+
+    <!-- Main container -->
+    <main id="menu-container" class="menu-container" style="display: none;">
+        <!-- Header -->
+        <header class="menu-header">
+            <h1 class="menu-title">Coffee Bar Menu</h1>
+            <div class="header-divider"></div>
+        </header>
+
+        <!-- Featured items carousel (opcional) -->
+        <section id="featured-section" class="featured-section" aria-label="Productos destacados">
+            <!-- Populated by JS -->
+        </section>
+
+        <!-- Categories navigation -->
+        <nav id="category-nav" class="category-nav" aria-label="Categorías del menú">
+            <!-- Populated by JS -->
+        </nav>
+
+        <!-- Menu content -->
+        <div id="menu-content" class="menu-content">
+            <!-- Populated by JS -->
+        </div>
+
+        <!-- Footer with branding -->
+        <footer class="menu-footer">
+            <div class="brand-logo">
+                <p class="brand-text">Brew</p>
+                <p class="brand-subtext">Coffee & Tea Spot</p>
+            </div>
+            <div class="footer-info">
+                <p class="last-updated" id="last-updated"></p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Error state -->
+    <div id="error-state" class="error-state" style="display: none;">
+        <div class="error-content">
+            <h2>😔 Ups, algo salió mal</h2>
+            <p>No pudimos cargar el menú. Por favor, intenta de nuevo.</p>
+            <button id="retry-button" class="retry-button">Reintentar</button>
+        </div>
+    </div>
+
+    <!-- Offline indicator -->
+    <div id="offline-indicator" class="offline-indicator" style="display: none;">
+        <span>📶 Sin conexión - Mostrando menú guardado</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="menu-app.js" type="module"></script>
+</body>
+</html>
